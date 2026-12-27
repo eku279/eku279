@@ -10,14 +10,14 @@ I'm a Christian missionary in Odesa, Ukraine. I make free Bible, language and ch
 
 | If you want to | Open |
 |---|---|
-| look up a Bible chapter | [Find by Bible passage](https://eku279.github.io/bible/) |
+| look up a Bible chapter | [Find by Bible passage](https://eku279.github.io/bible/?l=en) |
 | read about a subject | [Find by topic](https://eku279.github.io/topics/en/) |
-| read the Bible with short notes | [The Bible, chapter by chapter](https://eku279.github.io/chapters/) |
-| ask hard questions about God | [Kitchen Talk](https://eku279.github.io/pytannia/) |
+| read the Bible with short notes | [The Bible, chapter by chapter](https://eku279.github.io/chapters/?l=en) |
+| ask hard questions about God | [Kitchen Talk](https://eku279.github.io/pytannia/#en) |
 | take first steps in the faith | [Growing in Christ](https://eku279.github.io/growing/) |
 | find help in grief | [When it hurts](https://eku279.github.io/koly/en/) |
-| learn a language | [English](https://eku279.github.io/english/en/) or [Chinese](https://eku279.github.io/chinese/) |
-| play | [All games](https://eku279.github.io/games/) |
+| learn a language | [English](https://eku279.github.io/english/en/) or [Chinese](https://eku279.github.io/chinese/?l=en) |
+| play | [All games](https://eku279.github.io/games/#en) |
 | find a video or podcast episode | [Reformed Library](https://eku279.github.io/reformed-library/#lang=en) |
 
 **The two projects**
@@ -25,7 +25,7 @@ I'm a Christian missionary in Odesa, Ukraine. I make free Bible, language and ch
 - [eku279.github.io](https://github.com/eku279/eku279.github.io): the site, with its lessons, readings, games and practical help for life in Ukraine
 - [reformed-library](https://github.com/eku279/reformed-library): a searchable index of my videos and podcast
 
-**Open data for churches and translators:** a [church glossary](https://eku279.github.io/glossary/) in English, Ukrainian and Chinese, and [two Reformed catechisms](https://eku279.github.io/catechism/en/) in Ukrainian. No pastor has checked them yet, so corrections are welcome.
+**Open data for churches and translators:** a [church glossary](https://eku279.github.io/glossary/?lang=en) in English, Ukrainian and Chinese, and [two Reformed catechisms](https://eku279.github.io/catechism/en/) in Ukrainian. No pastor has checked them yet, so corrections are welcome.
 
 The texts, voices and pictures are made with the help of AI. Read with an open Bible and alongside your church.
 

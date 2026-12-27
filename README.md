@@ -31,6 +31,8 @@ The texts, voices and pictures are made with the help of AI. Read with an open B
 
 Found a mistake? [Open an issue](https://github.com/eku279/eku279.github.io/issues/new) or write to [@edi2730](https://www.instagram.com/edi2730/) on Instagram.
 
+This is free, and always will be. If you're a believer and would like to support my ministry in Odesa, you can [give through Allegro](https://allegrosolutions.org/donate/AllegroDonate/index/Ukr-Wu.EKW).
+
 ## Українська
 
 Я християнський місіонер в Одесі. Роблю безкоштовні сторінки про Біблію, мови та церкву українською й англійською, а деякі й китайською. Реєструватися чи платити ніде не треба.
